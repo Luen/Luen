@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Luen Warneke&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 74, Total Commits  (last year) : 2755, Total PRs: 1497, Total Issues: 864, Contributed to (last year): 24</desc>
+        <desc id="descId">Total Stars Earned: 74, Total Commits  (last year) : 2774, Total PRs: 1497, Total Issues: 864, Contributed to (last year): 24</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 39.96072331834925;
+        stroke-dashoffset: 39.959688204339805;
       }
     }
   
